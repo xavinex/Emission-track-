@@ -1,0 +1,6 @@
+
+{
+  "name": "Pak-EmissionTrack: National GHG & Air Pollutant Inventory",
+  "description": "A comprehensive, production-ready system for the Pakistan Environmental Protection Agency to collect, validate, and aggregate emission data. Includes multi-tier uncertainty analysis, key category identification, and immutable freeze packages.",
+  "requestFramePermissions": ["geolocation"]
+}
